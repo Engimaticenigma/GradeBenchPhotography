@@ -46,3 +46,7 @@ or sell copies of this software or its source code without explicit written
 permission from the author.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+
+
+You may find the files to download under Github: Tags > v0.1.0
