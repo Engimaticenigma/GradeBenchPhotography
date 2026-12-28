@@ -1,7 +1,7 @@
 # GradeBenchPhotography
 
-FOR THE LATEST RELEASE, PLEASE FIND IT UNDER TAGS > v(latest release)
-
+**FOR THE LATEST RELEASE, PLEASE FIND IT UNDER TAGS > v(latest release)
+**
 GradeBench  
 A free, local RAW color grading app for Windows. No generative AI: your photo is developed and adjusted with deterministic math and 3D LUTs, and it never leaves your computer.  
 Features
