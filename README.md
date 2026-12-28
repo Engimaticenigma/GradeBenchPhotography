@@ -28,7 +28,7 @@ Click Open photo, then try Auto tone. Drag across the image to compare, or hold 
 
 Known limits
 
-Early release (0.1.1). Large files take a while to export. Exports do not carry over EXIF metadata or an embedded color profile (colors are sRGB).
+Early release (0.1.2). Large files take a while to export. Exports do not carry over EXIF metadata or an embedded color profile (colors are sRGB).
 
 Build from source
 
